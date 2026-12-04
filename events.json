@@ -1,5 +1,25 @@
 [
   {
+    "date": "Dec 4, 2026",
+    "dateSort": "2026-12-04T00:00:00",
+    "jurisdiction": "Trade Press",
+    "state": "U.S.",
+    "category": "Industry / Trade",
+    "broadCategory": "industry",
+    "sector": "Pending review",
+    "headline": "Inside Care Hospice\u2019s AccentCare Transaction",
+    "detail": "Care Hospice intends to acquire AccentCare\u2019s hospice business in a transaction that would significantly expand its national presence and strengthen its position in the hospice and palliative care market. The proposed acquisition was disclosed in a Notice of Material Change filed with the Massachusetts Health Policy Commission. The state commission reviewed the transaction because both [&#8230;] The post Inside Care Hospice\u2019s AccentCare Transaction appeared first on Hospice News .",
+    "creditDirection": "Positive",
+    "severity": "Critical",
+    "riskScore": 8,
+    "sourceAgency": "Hospice News",
+    "sourceVerification": "Trade press \u2014 not a primary source",
+    "sourceURL": "https://hospicenews.com/2026/12/04/inside-care-hospices-accentcare-transaction/",
+    "effectiveDate": "Pending review",
+    "borrowers": [],
+    "id": "IND-120"
+  },
+  {
     "date": "Dec 2, 2026",
     "dateSort": "2026-12-02T00:00:00",
     "jurisdiction": "Trade Press",
