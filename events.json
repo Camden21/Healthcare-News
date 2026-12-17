@@ -1,5 +1,25 @@
 [
   {
+    "date": "Dec 16, 2026",
+    "dateSort": "2026-12-16T00:00:00",
+    "jurisdiction": "Trade Press",
+    "state": "U.S.",
+    "category": "Industry / Trade",
+    "broadCategory": "fraud",
+    "sector": "Pending review",
+    "headline": "Proposed Settlement Would Require Annual Nursing Home Surveys in State, Faster Complaint Investigations",
+    "detail": "The gaps in oversight due to survey delays have caused headaches for residents and facilities alike in recent years. Residents have connected survey backlogs to neglect, while nursing homes are frustrated that corrective actions and improvements often go unrecorded for long periods, potentially unfairly affecting their Five-Star ratings. Now, one state is getting pushed harder to [&#8230;] The post Proposed Settlement Would Require Annual Nursing Home Surveys in State, Faster Complaint Investigations appeared first on Skilled Nursing News .",
+    "creditDirection": "Mixed",
+    "severity": "High",
+    "riskScore": 8,
+    "sourceAgency": "Skilled Nursing News",
+    "sourceVerification": "Trade press \u2014 not a primary source",
+    "sourceURL": "https://skillednursingnews.com/2026/12/proposed-settlement-would-require-annual-nursing-home-surveys-in-state-faster-complaint-investigations/",
+    "effectiveDate": "Pending review",
+    "borrowers": [],
+    "id": "FRD-054"
+  },
+  {
     "date": "Dec 15, 2026",
     "dateSort": "2026-12-15T00:00:00",
     "jurisdiction": "Trade Press",
