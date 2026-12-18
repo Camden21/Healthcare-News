@@ -1,5 +1,25 @@
 [
   {
+    "date": "Dec 18, 2026",
+    "dateSort": "2026-12-18T00:00:00",
+    "jurisdiction": "Trade Press",
+    "state": "U.S.",
+    "category": "Industry / Trade",
+    "broadCategory": "fraud",
+    "sector": "Pending review",
+    "headline": "Hospice News\u2019 10 Most-Read Stories of 2026",
+    "detail": "Hospice fraud, a Medicare enrollment moratorium and large acquisitions were top-of-mind issues for hospice providers in 2026, as evidenced by the 10 most-read Hospice News stories of the year. Four of our top 10 stories focused on fraud and efforts to fight it by state governments and the U.S Centers for Medicaid &#38; Medicaid Services [&#8230;] The post Hospice News\u2019 10 Most-Read Stories of 2026 appeared first on Hospice News .",
+    "creditDirection": "Negative",
+    "severity": "Critical",
+    "riskScore": 8,
+    "sourceAgency": "Hospice News",
+    "sourceVerification": "Trade press \u2014 not a primary source",
+    "sourceURL": "https://hospicenews.com/2026/12/18/hospice-news-10-most-read-stories-of-2026/",
+    "effectiveDate": "Pending review",
+    "borrowers": [],
+    "id": "FRD-055"
+  },
+  {
     "date": "Dec 16, 2026",
     "dateSort": "2026-12-16T00:00:00",
     "jurisdiction": "Trade Press",
