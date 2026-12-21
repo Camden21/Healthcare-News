@@ -1,5 +1,25 @@
 [
   {
+    "date": "Dec 21, 2026",
+    "dateSort": "2026-12-21T00:00:00",
+    "jurisdiction": "Trade Press",
+    "state": "U.S.",
+    "category": "Industry / Trade",
+    "broadCategory": "cms",
+    "sector": "Pending review",
+    "headline": "\u2018Tremendous Victory\u2019: Senate Passes $12.5B Healthcare Bill Benefiting Nursing Homes, With Medicare Advantage Reforms, Physician Payment Relief",
+    "detail": "The Senate passed the bipartisan Health Care Extenders and Improvement Act early Sunday, approving a health policy package with provisions beneficial to nursing homes, including streamlined prior authorization for Medicare Advantage beneficiaries and the prevention of a Medicare physician payment cut. The $12.5 billion package was passed by voice vote in the Senate, following last-minute negotiations [&#8230;] The post \u2018Tremendous Victory\u2019: Senate Passes $12.5B Healthcare Bill Benefiting Nursing Homes, With Medicare Advantage Reforms, Physician Payment Relief appeared first on Skilled Nursing News .",
+    "creditDirection": "Mixed",
+    "severity": "Critical",
+    "riskScore": 8,
+    "sourceAgency": "Skilled Nursing News",
+    "sourceVerification": "Trade press \u2014 not a primary source",
+    "sourceURL": "https://skillednursingnews.com/2026/12/tremendous-victory-senate-passes-12-5b-healthcare-bill-benefiting-nursing-homes-with-medicare-advantage-reforms-physician-payment-relief/",
+    "effectiveDate": "Pending review",
+    "borrowers": [],
+    "id": "FED-051"
+  },
+  {
     "date": "Dec 18, 2026",
     "dateSort": "2026-12-18T00:00:00",
     "jurisdiction": "Trade Press",
