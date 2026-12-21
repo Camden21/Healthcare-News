@@ -1,5 +1,140 @@
 [
   {
+    "date": "Dec 21, 2026",
+    "dateSort": "2026-12-21T00:00:00",
+    "title": "Weekly Medicaid, Home Health & HCBS Update",
+    "throughDate": "Through December 21, 2026",
+    "overviewHtml": "<p>This week's dominant theme is divergence between federal payment mechanics that are now locked in on paper but not yet operative, and state-level Medicaid actions that are moving faster and are more immediately credit-relevant. CMS's CY2027 home health final rule and the federal Medicaid work-requirement enforcement pause are both real, dated federal actions, but neither changes any provider's cash flow today: the home health rate update does not take effect until January 1, 2027, and the work-requirement pause only confirms that most states will NOT begin denying or terminating Medicaid eligibility for noncompliance before mid-2027. Separately, Nebraska's move to a flat, lower statewide personal-care rate and its first-ever HCBS waitlist is a live example of the state-budget pressure KFF's new 50-state survey documents more broadly. I found no new broad federal reimbursement cut to Medicare or Medicaid home health this week, and the mid-December government funding bill averted a shutdown that could have disrupted claims processing, so there is no payment-disruption event to underwrite around this week either.</p>",
+    "items": [
+      {
+        "headline": "CMS finalizes CY2027 home health payment rule, but it is not yet in effect",
+        "status": "Finalized November 4, 2026; takes effect January 1, 2027 \u2014 not operative as of this writing.",
+        "statusTier": "pending",
+        "bodyHtml": "<p>CMS's CY 2027 Home Health Prospective Payment System final rule (CMS-1844-F) sets a 2.4% aggregate Medicare payment increase for home health agencies, worth an estimated $415 million relative to CY2026. That headline figure is built from two separate pieces: a 2.1% payment update ($365 million) and an estimated 0.3% increase ($50 million) from an updated fixed-dollar-loss (FDL) ratio, now set at 0.29%, which governs outlier payments.</p><p>Offsetting the increase, CMS is continuing a -3.0% temporary adjustment to the national standardized base payment rate. This adjustment exists to recoup retrospective overpayments CMS says it made to agencies in CYs 2020-2025 under the Patient-Driven Groupings Model (PDGM) transition, and to maintain budget neutrality for permanent case-mix adjustments. The rule keeps the 30-day payment unit and PDGM case-mix methodology unchanged.</p><p>The rule also tightens program integrity: all Medicare enrollment revocation grounds become retroactive to the date noncompliance began (allowing CMS to claw back payments made during the noncompliance period), and hospices, HHAs and DMEPOS suppliers must re-enroll as new providers and undergo a new survey or accreditation after certain majority changes of ownership.</p>",
+        "creditImplication": "I would not book the 2.4% increase as a CY2027 EBITDA benefit until January 1, 2027 arrives, and even then the net effect for a given borrower depends heavily on its outlier mix and exposure to the -3% claw-back adjustment, which is a real, ongoing drag rather than a one-time item. The change-of-ownership re-enrollment/survey requirement is a timing risk I will flag in any HHA M&amp;A diligence, since it can delay billing privileges post-close.",
+        "sources": [
+          {
+            "label": "CMS Fact Sheet \u2014 CY2027 Home Health PPS Final Rule (CMS-1844-F)",
+            "url": "https://www.cms.gov/newsroom/fact-sheets/calendar-year-cy-2027-home-health-prospective-payment-system-final-rule-cms-1844-f"
+          },
+          {
+            "label": "Home Health Care News \u2014 CMS Finalizes 2027 Home Health Medicare Payment Rule",
+            "url": "https://homehealthcarenews.com/2026/11/cms-finalizes-2027-home-health-medicare-payment-rule-with-2-4-rate-increase/"
+          }
+        ]
+      },
+      {
+        "headline": "CMS lets states pause Medicaid work-requirement enforcement through June 2027; this is a delay, not a repeal",
+        "status": "CMS guidance issued November 13, 2026; states had to notify CMS by December 11, 2026 to use the pause, which runs through June 30, 2027.",
+        "statusTier": "implemented",
+        "bodyHtml": "<p>CMS issued State Medicaid Director Letter #26-006 on November 13, 2026, offering states an optional, six-month 'hold harmless' period during which CMS will not take enforcement action against a state for failing to condition Medicaid eligibility on the new federal community-engagement (work) requirement. States that want to use the full period had to notify CMS by December 11, 2026; the pause runs through June 30, 2027. States electing it must still determine whether applicants and enrollees meet the requirement or qualify for an exemption or hardship exception \u2014 they just cannot deny or disenroll people for noncompliance during the pause.</p><p>Reporting around the December 11 deadline (Stateline, Ballotpedia) indicates most states subject to the requirement are using some version of this delay; a smaller group \u2014 including Nebraska and Montana, which began enforcement in May and July 2026 respectively, and Iowa, which began applying the requirement to new applicants on December 1 \u2014 are proceeding on the original timeline. Separately, at least 19 states have asked CMS for a distinct 'good faith effort' exemption, citing a late-October federal court ruling that vacated the medical-frailty exemption definition; a 26-state coalition also has litigation pending over the rule's rollout. None of this delays the underlying statutory requirement itself, which remains on the books \u2014 it only pauses enforcement (denials/disenrollments) in the states that elect it.</p>",
+        "creditImplication": "For any Medicaid-dependent operator, I should not assume a near-term reduction in Medicaid enrollment or revenue from work-requirement disenrollments in states using the hold-harmless option \u2014 that risk is now pushed to mid-2027 at the earliest, and later if good-faith exemptions are granted. I will track each state's election status individually, since it directly affects the timing of eligibility churn exposure in borrowers' payer mix.",
+        "sources": [
+          {
+            "label": "Medicaid.gov \u2014 SMD #26-006",
+            "url": "https://www.medicaid.gov/Federal-Policy-Guidance/Downloads/smd26006.pdf"
+          },
+          {
+            "label": "KFF Quick Insight \u2014 CMS Announces Optional 6-Month Delay for Enforcing Medicaid Work Requirements",
+            "url": "https://www.kff.org/quick-insights/cms-announces-optional-6-month-delay-for-enforcing-medicaid-work-requirements/"
+          },
+          {
+            "label": "Ballotpedia \u2014 Most states subject to Medicaid work requirements plan to delay enforcement",
+            "url": "https://news.ballotpedia.org/2026/12/08/most-states-subject-to-medicaid-work-requirements-plan-to-delay-enforcement/"
+          }
+        ]
+      },
+      {
+        "headline": "Nebraska moves to cut its Aged and Disabled Waiver personal-care rate and plans the state's first HCBS waitlist",
+        "status": "Announced by DHHS; rate change takes effect January 1, 2027; a first-ever enrollment waitlist is planned for around April 2027, pending CMS approval of a waiver amendment.",
+        "statusTier": "pending",
+        "bodyHtml": "<p>Nebraska DHHS will move Aged and Disabled (AD) Waiver personal care from individually negotiated provider rates \u2014 which ranged from the mid-$20s to $40 per hour and averaged just over $32 \u2014 to a single statewide rate of $26.32 per hour, effective January 1, 2027. DHHS frames this as aligning with the KFF-reported national median rate; it does not change the separately estimated $17-$18/hour frontline worker wage. Developmental-disability waiver provider rates separately drop 4% on January 1, 2027, with a second 4% cut following in 2028.</p><p>DHHS also plans to end funding for home and vehicle modifications in July 2027, and intends to request CMS approval to implement the state's first-ever waitlist for new AD Waiver enrollment, targeted for around April 2027. The state cites a 75% increase in AD Waiver costs since 2023 and says the changes avoid roughly $586 million in additional state funding that would otherwise be needed (versus a cited $1.2 billion gap without the changes); a state senator estimated delaying implementation by one month would cost $20 million.</p><p>Governor Pillen's office has said the changes will proceed as planned despite public comment pushback in two prior comment periods (Dec. 2025-Jan. 2026 and Feb.-Mar. 2026), during which DHHS dropped an earlier proposed 40-hour weekly cap on live-in caregiver billing.</p>",
+        "creditImplication": "For any home-care or PCS operator with Nebraska AD Waiver exposure, I would model the January 1, 2027 rate cut as a real, dated revenue-per-hour reduction \u2014 not a proposal \u2014 and stress-test margins against a rate near the low-to-mid $20s if the operator was previously negotiating above $26.32/hour. The planned waitlist is a separate, later risk to new-patient volume growth that I would flag but not yet underwrite, since it still needs a CMS-approved waiver amendment.",
+        "sources": [
+          {
+            "label": "WOWT \u2014 Nebraska DHHS defends Medicaid rate cuts, citing rising costs and budget pressures",
+            "url": "https://www.wowt.com/2026/12/02/live-11-nebraska-dhhs-discuss-upcoming-medicaid-rate-adjustments/"
+          },
+          {
+            "label": "WOWT \u2014 Nebraska announces Medicaid waiver changes affecting in-home care",
+            "url": "https://wowt.com/2026/11/23/nebraska-announces-medicaid-waiver-changes-affecting-families-who-care-disabled-relatives-home/"
+          },
+          {
+            "label": "Nebraska DHHS \u2014 Governor Pillen Directs DHHS to Make Critical Changes to AD Waiver",
+            "url": "https://dhhs.ne.gov/Pages/Governor-Pillen-Directs-DHHS-to-Make-Critical-Changes-to-AD-Waiver.aspx"
+          }
+        ]
+      },
+      {
+        "headline": "KFF's new 50-state survey shows Medicaid HCBS enrollment/spending caps are already the norm, with more states adding limits for FY2027",
+        "status": "Survey published December 1, 2026, reporting on current state practice; roughly a quarter of responding states report new cost-containment strategies planned for FY2027, which are state proposals, not yet operative.",
+        "statusTier": "implemented",
+        "bodyHtml": "<p>KFF's 24th annual 50-state Medicaid HCBS survey (fielded April-August 2026, published December 1, 2026) finds states operated more than 300 distinct Medicaid home care programs in 2026 \u2014 258 under 1915(c) waivers and 15 under 1115 waivers \u2014 and that capping waiver enrollment or total/per-participant spending is already standard practice across the large majority of responding states, most commonly via limits on the number of waiver participants. More than 5 million people used Medicaid-covered home care in 2026, versus 1.4 million who used institutional long-term care.</p><p>Looking ahead, 13 states (per Home Health Care News' reporting on the survey) \u2014 including Arizona, Colorado, Nebraska, Oklahoma, Kansas, Missouri, Illinois, Indiana, Ohio, Kentucky, Virginia, New York, and Washington, D.C. \u2014 told KFF they plan new cost-containment strategies for FY2027, which KFF notes could mean either tighter caps or, in some cases, expanded enrollment limits that let states serve more people. Nevada was the only state to add a new waiver in 2026, while Colorado, Iowa, Maryland and New Mexico consolidated existing waivers.</p>",
+        "creditImplication": "The survey confirms that waiver waitlists and enrollment caps \u2014 like the one Nebraska is now adding \u2014 are a structural, pre-existing feature of Medicaid HCBS financing in most states, not a new emergency measure; I should underwrite growth assumptions for HCBS-dependent operators against existing state caps rather than assuming open-ended enrollment, and watch the 13 named states for FY2027 state-plan or waiver-amendment filings that would convert these stated intentions into operative limits.",
+        "sources": [
+          {
+            "label": "KFF \u2014 Medicaid Home Care (HCBS) in 2026",
+            "url": "https://www.kff.org/medicaid/medicaid-home-care-hcbs-in-2026/"
+          },
+          {
+            "label": "Home Health Care News \u2014 States Plan New Medicaid Home Care Limits For 2027",
+            "url": "https://homehealthcarenews.com/2026/12/states-plan-new-medicaid-home-care-limits-for-2027/"
+          }
+        ]
+      },
+      {
+        "headline": "MedPAC reaffirms recommended 4% cut to skilled nursing facility Medicare rates for FY2027 \u2014 still only a recommendation to Congress",
+        "status": "MedPAC recommendation from March 2026, restated in a December 10, 2026 staff presentation; Congress has not acted and no rate change has been enacted.",
+        "statusTier": "proposed",
+        "bodyHtml": "<p>MedPAC's March 2026 Report to Congress recommended that Congress reduce calendar year 2026 Medicare base payment rates for skilled nursing facilities by 4% for fiscal year 2027. At its December 10, 2026 public meeting, MedPAC staff presented its annual payment-adequacy review of SNF services, marked 'preliminary and subject to change,' which did not alter the 4% figure and rated fee-for-service beneficiary access to SNF care as adequate.</p><p>MedPAC recommendations carry no statutory force; they require Congress to act through separate legislation, and Congress has taken no such action on this recommendation as of this week. For context, MedPAC's prior-year recommendation (a 3% FY2026 cut) also was not enacted by Congress.</p>",
+        "creditImplication": "I treat this strictly as an advisory recommendation with no earnings impact \u2014 SNF Medicare rates are unchanged \u2014 but it signals where congressional pressure on SNF margins could move if a future reconciliation or appropriations vehicle picks it up, so I would ask skilled-nursing borrowers how much Medicare margin cushion they are carrying against a hypothetical 4% rate reduction rather than assume it is coming.",
+        "sources": [
+          {
+            "label": "MedPAC \u2014 Tab G: SNF Payment Adequacy Update, December 2026",
+            "url": "https://www.medpac.gov/wp-content/uploads/2026/12/Tab-G-SNF-update-Dec-2026.pdf"
+          },
+          {
+            "label": "MedPAC \u2014 Skilled Nursing Facility Services Recommendation",
+            "url": "https://www.medpac.gov/recommendation/skilled-nursing-facility-services-4/"
+          }
+        ]
+      }
+    ],
+    "table": [
+      {
+        "development": "CY2027 Home Health PPS final rule (+2.4%/-3% adjustment)",
+        "status": "Enacted / implementation underway",
+        "read": "Do not book as a CY2026 or current-period benefit; effective Jan. 1, 2027"
+      },
+      {
+        "development": "Medicaid work-requirement hold-harmless (through June 30, 2027)",
+        "status": "Implemented",
+        "read": "Enforcement/disenrollment risk pushed to mid-2027+ in electing states; track state-by-state election"
+      },
+      {
+        "development": "Nebraska AD Waiver personal-care rate cut to $26.32/hr + planned waitlist",
+        "status": "Proposed",
+        "read": "Real, dated rate-cut exposure for Jan. 1, 2027; waitlist is a later, separate risk pending CMS approval"
+      },
+      {
+        "development": "KFF 50-state HCBS enrollment/spending cap survey",
+        "status": "Not newly implemented",
+        "read": "Confirms caps/waitlists are already structural; underwrite growth against existing state limits"
+      },
+      {
+        "development": "MedPAC recommended 4% FY2027 SNF Medicare rate cut",
+        "status": "Partly rhetoric",
+        "read": "No enacted rate change; advisory only, Congress has not acted"
+      },
+      {
+        "development": "Federal government shutdown / Medicaid-Medicare claims disruption",
+        "status": "Not newly implemented",
+        "read": "Shutdown averted Dec. 11-12, 2026 via CR through March 19, 2027; no payment-processing disruption occurred"
+      }
+    ],
+    "focusHtml": "<p>Given this week's developments, I would prioritize four diligence threads: first, for any borrower with Nebraska AD Waiver personal-care revenue, confirm current negotiated hourly rates against the incoming $26.32/hour statewide rate and model the January 1, 2027 cash-flow impact directly rather than waiting for a quarter of reported results. Second, for multi-state PCS/HCBS operators, map state-by-state Medicaid work-requirement election status (hold-harmless vs. proceeding vs. good-faith-exemption request) against each state's revenue concentration, since eligibility-driven enrollment risk will land on very different timelines state by state through mid-2027. Third, revisit Medicaid DSO and denied-claim trends now that the home health final rule's enrollment-revocation and change-of-ownership re-enrollment provisions are locked in, since both increase the working-capital and timing risk of any pending HHA change-of-ownership transaction. Fourth, cross-check each HCBS/waiver-dependent borrower's exposure against KFF's finding that caps or waitlists already exist in nearly all states, and specifically flag the 13 states named as planning new FY2027 cost-containment strategies for closer SPA/waiver-amendment monitoring in the coming months.</p>"
+  },
+  {
     "date": "Nov 23, 2026",
     "dateSort": "2026-11-23T00:00:00",
     "title": "Weekly Medicaid, Home Health & HCBS Update",
